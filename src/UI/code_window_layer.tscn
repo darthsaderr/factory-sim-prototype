@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://blj1550cmdx1p"]
 
+[ext_resource type="Script" uid="uid://dhejvc4ufdt3" path="res://src/UI/run_button.gd" id="1_n7ou5"]
+
 [sub_resource type="SyntaxHighlighter" id="SyntaxHighlighter_qwxfj"]
 
 [node name="CodeWindowLayer" type="CanvasLayer" unique_id=1034054504]
@@ -9,6 +11,10 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 53.0
+offset_top = 45.0
+offset_right = 53.0
+offset_bottom = 45.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -27,7 +33,7 @@ grow_vertical = 2
 syntax_highlighter = SubResource("SyntaxHighlighter_qwxfj")
 gutters_draw_line_numbers = true
 
-[node name="Button" type="Button" parent="Control/Window" unique_id=1666933421]
+[node name="RunButton" type="Button" parent="Control/Window" unique_id=1666933421]
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -38,3 +44,6 @@ offset_top = -31.0
 grow_horizontal = 0
 grow_vertical = 0
 text = "Run Code"
+script = ExtResource("1_n7ou5")
+
+[connection signal="pressed" from="Control/Window/RunButton" to="Control/Window/RunButton" method="_on_pressed"]

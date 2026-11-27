@@ -1,0 +1,23 @@
+extends Node
+
+# Your game code — loads and runs player .sgd files
+func run_player_code(code: String, player: Node) -> void:
+	# 1. Create the script resource
+	var script := SafeGDScript.new()
+	script.set_source_code(code)  # ← player's code from CodeEdit
+
+	# 2. Create a node and attach it
+	var node := Node.new()
+	node.name = "PlayerCode"
+	node.set_script(script)
+
+	# 3. Restrict BEFORE adding to tree (critical)
+	node.set("restrictions", true)
+	node.set("execution_timeout", 200)  # millions of instructions
+	node.set("memory_max", 16)          # MB
+
+	# 4. Add to tree → triggers _ready() in the player's code
+	add_child(node)
+
+	# 5. Call functions on the node to interact
+	node.call("mod_init", {"player": player})   
