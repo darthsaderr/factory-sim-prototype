@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://10ianlrcj5pn"]
+
+[ext_resource type="Script" uid="uid://crnft3sk0fd8k" path="res://src/UI/spawn_dialog.gd" id="1_vb4my"]
+
+[node name="SpawnDialog" type="CanvasLayer" unique_id=1170734204]
+script = ExtResource("1_vb4my")
+
+[node name="Control" type="Control" parent="." unique_id=1530744733]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Control" unique_id=1776530769]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -82.0
+offset_top = -77.0
+offset_right = 82.0
+offset_bottom = 112.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EnterPosLabel" type="Label" parent="Control/Panel" unique_id=112534915]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -54.5
+offset_top = 11.0
+offset_right = 54.5
+offset_bottom = 34.0
+grow_horizontal = 2
+text = "Enter Position"
+
+[node name="xLabel" type="Label" parent="Control/Panel" unique_id=790212588]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 13.0
+offset_top = -33.0
+offset_right = 37.0
+offset_bottom = -10.0
+grow_vertical = 2
+text = "x:"
+
+[node name="yLabel" type="Label" parent="Control/Panel" unique_id=1391226944]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -84.5
+offset_right = 34.0
+offset_bottom = -61.5
+grow_vertical = 0
+text = "y:"
+
+[node name="xTextInput" type="TextEdit" parent="Control/Panel" unique_id=1924635380]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -39.5
+offset_right = 42.0
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+tab_input_mode = false
+
+[node name="yTextInput" type="TextEdit" parent="Control/Panel" unique_id=429570333]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -41.0
+offset_top = -88.5
+offset_right = 41.0
+offset_bottom = -54.5
+grow_horizontal = 2
+grow_vertical = 0
+tab_input_mode = false
+
+[node name="SpawnButton" type="Button" parent="Control/Panel" unique_id=1793837641]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -44.0
+offset_right = 68.0
+offset_bottom = -13.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Spawn"
+
+[node name="CancelButton" type="Button" parent="Control/Panel" unique_id=116492809]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -64.0
+offset_top = -44.0
+offset_right = -4.0
+offset_bottom = -13.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Cancel"
+
+[connection signal="pressed" from="Control/Panel/SpawnButton" to="." method="_on_spawn_button_pressed"]
+[connection signal="pressed" from="Control/Panel/CancelButton" to="." method="_on_cancel_button_pressed"]

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://munjd4l4153u"]
+
+[ext_resource type="PackedScene" uid="uid://jbpu8ffm4430" path="res://models/KayKit_Prototype_Bits_1.1_EXTRA/Assets/gltf/Primitive_Wall.gltf" id="1_e57xe"]
+
+[node name="Wall" type="Node3D" unique_id=1388291072]
+
+[node name="Primitive_Wall2" parent="." unique_id=2140341346 instance=ExtResource("1_e57xe")]

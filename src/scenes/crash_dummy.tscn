@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://0xsp0cknfmij"]
+
+[ext_resource type="Script" uid="uid://c5qe1y1w8xnmy" path="res://src/scenes/crash_dummy.gd" id="1_q8kn3"]
+[ext_resource type="PackedScene" uid="uid://tlbsb88tb4g2" path="res://models/KayKit_Prototype_Bits_1.1_EXTRA/Character/Dummy.glb" id="1_stof8"]
+
+[node name="CrashDummy" type="Node3D" unique_id=588832009]
+script = ExtResource("1_q8kn3")
+
+[node name="Dummy" parent="." unique_id=176107382 instance=ExtResource("1_stof8")]

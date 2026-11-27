@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bx40qoc1tmgu5"]
+
+[ext_resource type="Script" uid="uid://bjtn10efl0o28" path="res://src/UI/command_buttons.gd" id="1_5eest"]
+
+[node name="CommandButtons" type="CanvasLayer" unique_id=2131370810]
+script = ExtResource("1_5eest")
+
+[node name="Control" type="Control" parent="." unique_id=1320768385]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PaceButton" type="Button" parent="Control" unique_id=1423811642]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 32
+text = "Pace"
+
+[node name="SpawnPressButton" type="Button" parent="Control" unique_id=2101582310]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -297.0
+offset_right = -95.0
+offset_bottom = 53.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 32
+text = "Spawn Press"
+
+[connection signal="pressed" from="Control/PaceButton" to="." method="_on_pace_button_pressed"]
+[connection signal="pressed" from="Control/SpawnPressButton" to="." method="_on_spawn_press_button_pressed"]

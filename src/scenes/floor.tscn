@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://c0e4oqcbxbjm0"]
+
+[ext_resource type="PackedScene" uid="uid://cgag4ncbepqro" path="res://src/scenes/floor_tile.tscn" id="1_olpso"]
+
+[node name="Floor" type="Node3D" unique_id=134455770]
+
+[node name="FloorTile" parent="." unique_id=1486739759 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 6)
+
+[node name="FloorTile7" parent="." unique_id=1123339798 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 2)
+
+[node name="FloorTile9" parent="." unique_id=2094930627 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 2)
+
+[node name="FloorTile8" parent="." unique_id=1241774416 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 2)
+
+[node name="FloorTile5" parent="." unique_id=2081371058 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 6)
+
+[node name="FloorTile6" parent="." unique_id=1358907655 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 10)
+
+[node name="FloorTile3" parent="." unique_id=940962048 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 6)
+
+[node name="FloorTile4" parent="." unique_id=1799570707 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 10)
+
+[node name="FloorTile2" parent="." unique_id=1789729628 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 10)
+
+[node name="FloorTile10" parent="." unique_id=1366593637 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -6)
+
+[node name="FloorTile11" parent="." unique_id=1717403856 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -10)
+
+[node name="FloorTile12" parent="." unique_id=1665256260 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -10)
+
+[node name="FloorTile13" parent="." unique_id=281952001 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -10)
+
+[node name="FloorTile14" parent="." unique_id=1574966457 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -6)
+
+[node name="FloorTile15" parent="." unique_id=452233264 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -2)
+
+[node name="FloorTile16" parent="." unique_id=1603142085 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -6)
+
+[node name="FloorTile17" parent="." unique_id=1245086241 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="FloorTile18" parent="." unique_id=443403640 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -2)
+
+[node name="FloorTile19" parent="." unique_id=779331453 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -6)
+
+[node name="FloorTile20" parent="." unique_id=919397779 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -10)
+
+[node name="FloorTile21" parent="." unique_id=955486132 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -10)
+
+[node name="FloorTile22" parent="." unique_id=1632259783 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -10)
+
+[node name="FloorTile23" parent="." unique_id=1844367261 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -6)
+
+[node name="FloorTile24" parent="." unique_id=1564819970 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+
+[node name="FloorTile25" parent="." unique_id=1928921935 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -6)
+
+[node name="FloorTile26" parent="." unique_id=1786344338 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -2)
+
+[node name="FloorTile27" parent="." unique_id=2064137131 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -2)
+
+[node name="FloorTile28" parent="." unique_id=1904024565 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="FloorTile29" parent="." unique_id=1872826049 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="FloorTile30" parent="." unique_id=1098795804 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="FloorTile31" parent="." unique_id=1898253469 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+
+[node name="FloorTile32" parent="." unique_id=1522248698 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="FloorTile33" parent="." unique_id=1492745762 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 10)
+
+[node name="FloorTile34" parent="." unique_id=664749623 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+
+[node name="FloorTile35" parent="." unique_id=731404431 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
+
+[node name="FloorTile36" parent="." unique_id=1517393584 instance=ExtResource("1_olpso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)

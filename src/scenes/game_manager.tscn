@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://8pmmuxeifh57"]
+
+[ext_resource type="PackedScene" uid="uid://bcsoyjqkjjr4t" path="res://src/scenes/factory_level.tscn" id="1_ont3v"]
+[ext_resource type="Script" uid="uid://ban4pcu7xq5du" path="res://src/scenes/game_manager.gd" id="1_xqorn"]
+[ext_resource type="PackedScene" uid="uid://bx40qoc1tmgu5" path="res://src/UI/command_buttons.tscn" id="3_r85ce"]
+[ext_resource type="PackedScene" uid="uid://0xsp0cknfmij" path="res://src/scenes/crash_dummy.tscn" id="4_xqorn"]
+[ext_resource type="PackedScene" uid="uid://blj1550cmdx1p" path="res://src/UI/code_window_layer.tscn" id="6_fcicv"]
+[ext_resource type="PackedScene" uid="uid://10ianlrcj5pn" path="res://src/UI/spawn_dialog.tscn" id="6_ijrkg"]
+
+[node name="GameManager" type="Node" unique_id=408993284]
+script = ExtResource("1_xqorn")
+
+[node name="FactoryLevel" parent="." unique_id=1325942442 instance=ExtResource("1_ont3v")]
+
+[node name="CrashDummy" parent="." unique_id=588832009 instance=ExtResource("4_xqorn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+
+[node name="UI" type="Node" parent="." unique_id=579660152]
+
+[node name="CodeWindowLayer" parent="UI" unique_id=1034054504 instance=ExtResource("6_fcicv")]
+
+[node name="CommandButtons" parent="UI" unique_id=2131370810 instance=ExtResource("3_r85ce")]
+
+[node name="SpawnDialog" parent="UI" unique_id=1170734204 instance=ExtResource("6_ijrkg")]
+visible = false

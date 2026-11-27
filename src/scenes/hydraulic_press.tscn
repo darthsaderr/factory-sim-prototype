@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cn4mg0s318431"]
+
+[ext_resource type="PackedScene" uid="uid://ddhimtehynpvd" path="res://models/robots - factory/hydraulic press.fbx" id="1_h6wf8"]
+[ext_resource type="Texture2D" uid="uid://b1xhyufvdoxai" path="res://models/robots - factory/texture.png" id="2_txndh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kunr3"]
+albedo_texture = ExtResource("2_txndh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lejxf"]
+albedo_texture = ExtResource("2_txndh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xpvkf"]
+albedo_texture = ExtResource("2_txndh")
+
+[node name="HydraulicPress" type="Node3D" unique_id=1364945029]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+
+[node name="hydraulic_press" parent="." unique_id=1193707991 instance=ExtResource("1_h6wf8")]
+
+[node name="hydraulic press" parent="hydraulic_press" index="0" unique_id=1975538835]
+surface_material_override/0 = SubResource("StandardMaterial3D_kunr3")
+surface_material_override/1 = SubResource("StandardMaterial3D_lejxf")
+
+[node name="hydraulic press mobile" parent="hydraulic_press" index="1" unique_id=704466533]
+surface_material_override/0 = SubResource("StandardMaterial3D_xpvkf")
+
+[editable path="hydraulic_press"]

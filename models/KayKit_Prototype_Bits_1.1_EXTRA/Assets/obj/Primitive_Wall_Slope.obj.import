@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dys6y4lh7iwgj"
+path="res://.godot/imported/Primitive_Wall_Slope.obj-5b8ecb4facf0b8677d22ee1989b01621.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Primitive_Wall_Slope.obj-5b8ecb4facf0b8677d22ee1989b01621.mesh"]
+
+source_file="res://models/KayKit_Prototype_Bits_1.1_EXTRA/Assets/obj/Primitive_Wall_Slope.obj"
+dest_files=["res://.godot/imported/Primitive_Wall_Slope.obj-5b8ecb4facf0b8677d22ee1989b01621.mesh", "res://.godot/imported/Primitive_Wall_Slope.obj-5b8ecb4facf0b8677d22ee1989b01621.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

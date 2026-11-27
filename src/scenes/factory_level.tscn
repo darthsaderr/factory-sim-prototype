@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bcsoyjqkjjr4t"]
+
+[ext_resource type="PackedScene" uid="uid://c0e4oqcbxbjm0" path="res://src/scenes/floor.tscn" id="1_q6mr4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0rbb3"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_kxwfs"]
+sky_material = SubResource("ProceduralSkyMaterial_0rbb3")
+
+[sub_resource type="Environment" id="Environment_oypd2"]
+background_mode = 2
+sky = SubResource("Sky_kxwfs")
+glow_enabled = true
+
+[node name="FactoryLevel" type="Node3D" unique_id=1325942442]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1762959889]
+environment = SubResource("Environment_oypd2")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=397184429]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 15, 0)
+shadow_enabled = true
+
+[node name="Floor" parent="." unique_id=1777046105 instance=ExtResource("1_q6mr4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, -12)
+
+[node name="Floor3" parent="." unique_id=134455770 instance=ExtResource("1_q6mr4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 12)
+
+[node name="Floor4" parent="." unique_id=1228273978 instance=ExtResource("1_q6mr4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="Floor2" parent="." unique_id=400337253 instance=ExtResource("1_q6mr4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -12)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1599289139]
+transform = Transform3D(1, 0, 0, 0, 0.8028209, 0.59622025, 0, -0.59622025, 0.8028209, -0.56929684, 8.638556, 25.365326)

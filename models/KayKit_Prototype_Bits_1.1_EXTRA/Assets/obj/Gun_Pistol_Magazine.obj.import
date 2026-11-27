@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cphqy4tahilwr"
+path="res://.godot/imported/Gun_Pistol_Magazine.obj-43a94b36c6c06d91c8aaf25ddeb21644.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Gun_Pistol_Magazine.obj-43a94b36c6c06d91c8aaf25ddeb21644.mesh"]
+
+source_file="res://models/KayKit_Prototype_Bits_1.1_EXTRA/Assets/obj/Gun_Pistol_Magazine.obj"
+dest_files=["res://.godot/imported/Gun_Pistol_Magazine.obj-43a94b36c6c06d91c8aaf25ddeb21644.mesh", "res://.godot/imported/Gun_Pistol_Magazine.obj-43a94b36c6c06d91c8aaf25ddeb21644.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

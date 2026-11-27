@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://blj1550cmdx1p"]
+
+[sub_resource type="SyntaxHighlighter" id="SyntaxHighlighter_qwxfj"]
+
+[node name="CodeWindowLayer" type="CanvasLayer" unique_id=1034054504]
+
+[node name="Control" type="Control" parent="." unique_id=473289392]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Window" type="Window" parent="Control" unique_id=841461435]
+oversampling_override = 1.0
+title = "Code"
+position = Vector2i(50, 65)
+size = Vector2i(300, 200)
+
+[node name="CodeEdit" type="CodeEdit" parent="Control/Window" unique_id=992762355]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+syntax_highlighter = SubResource("SyntaxHighlighter_qwxfj")
+gutters_draw_line_numbers = true
+
+[node name="Button" type="Button" parent="Control/Window" unique_id=1666933421]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -82.0
+offset_top = -31.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Run Code"
